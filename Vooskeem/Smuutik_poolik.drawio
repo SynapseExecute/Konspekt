@@ -13,7 +13,7 @@
         <mxCell id="BDiDtEgDSDMtOuQ_-wT3-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="BDiDtEgDSDMtOuQ_-wT3-8" target="BDiDtEgDSDMtOuQ_-wT3-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-2" value="Võta kapist kaal" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-2" value="Võta kapist kaalu" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="200" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="BDiDtEgDSDMtOuQ_-wT3-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="BDiDtEgDSDMtOuQ_-wT3-4" target="BDiDtEgDSDMtOuQ_-wT3-6">
@@ -86,23 +86,71 @@
         <mxCell id="BDiDtEgDSDMtOuQ_-wT3-20" value="Võtan kapist proteiinipulbri" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
           <mxGeometry x="45" y="1050" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="BDiDtEgDSDMtOuQ_-wT3-22" target="BDiDtEgDSDMtOuQ_-wT3-34">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="105" y="1240" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="105" y="1240" />
+              <mxPoint x="110" y="1240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
         <mxCell id="BDiDtEgDSDMtOuQ_-wT3-22" value="Panen topsi 25g pulbrit" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
           <mxGeometry x="45" y="1150" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-28" value="Võtan kapist kreatiini" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="65" y="1240" width="80" height="80" as="geometry" />
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="BDiDtEgDSDMtOuQ_-wT3-33" target="BDiDtEgDSDMtOuQ_-wT3-35">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="BDiDtEgDSDMtOuQ_-wT3-33" value="Panen topsi 10g pulbrit" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
-          <mxGeometry x="30" y="1340" width="120" height="60" as="geometry" />
+          <mxGeometry x="45" y="1350" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-34" value="" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
-          <mxGeometry x="170" y="1250" width="120" height="60" as="geometry" />
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-34" value="Võtan kapist kreatiini" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1270" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-39" value="Jah" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="BDiDtEgDSDMtOuQ_-wT3-35" target="BDiDtEgDSDMtOuQ_-wT3-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-44" value="EI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="BDiDtEgDSDMtOuQ_-wT3-35" target="BDiDtEgDSDMtOuQ_-wT3-40">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="BDiDtEgDSDMtOuQ_-wT3-35" value="Kas topsid lauapeal mind segavad?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="65" y="1430" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-36" value="Panen topsid peitu" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="BDiDtEgDSDMtOuQ_-wT3-36">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="1590" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="370" y="1590" />
+              <mxPoint x="135" y="1590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-36" value="Panen topsid ära" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
           <mxGeometry x="260" y="1440" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.558;entryY=0.05;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="BDiDtEgDSDMtOuQ_-wT3-34" target="BDiDtEgDSDMtOuQ_-wT3-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-40" value="Joon smuuti ära" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="1610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="BDiDtEgDSDMtOuQ_-wT3-41" target="BDiDtEgDSDMtOuQ_-wT3-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-41" value="Pesen nõud" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="1710" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="BDiDtEgDSDMtOuQ_-wT3-42" target="BDiDtEgDSDMtOuQ_-wT3-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-42" value="Panen kõik asjad tagasi kappi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="1830" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.567;entryY=0.017;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="BDiDtEgDSDMtOuQ_-wT3-40" target="BDiDtEgDSDMtOuQ_-wT3-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BDiDtEgDSDMtOuQ_-wT3-49" value="Lõpp" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="45" y="1930" width="120" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
