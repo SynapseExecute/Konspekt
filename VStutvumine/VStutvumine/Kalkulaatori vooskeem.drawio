@@ -1,0 +1,58 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Leht-1" id="3walLivLBprzF3UdACWT">
+    <mxGraphModel dx="2893" dy="1201" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-1" value="Vooskeem programmile mis liidab kaks arvu kokku ja kuvab kasutajale selle tulemuse" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-490" y="50" width="480" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QBQM2BOHTGnohu_MFOv3-2" target="QBQM2BOHTGnohu_MFOv3-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-2" value="Algus" style="ellipse;whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="150" y="30" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QBQM2BOHTGnohu_MFOv3-3" target="QBQM2BOHTGnohu_MFOv3-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-3" value="Tekita täisarvu adnmetüüpi muutuja &quot;&lt;font style=&quot;color: rgb(255, 153, 153);&quot;&gt;arv1&lt;/font&gt;&quot; kus väärtus on hetkel 0" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=45;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-22.5" y="190" width="465" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QBQM2BOHTGnohu_MFOv3-4" target="QBQM2BOHTGnohu_MFOv3-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-4" value="Tekita täisarvu adnmetüüpi muutuja &quot;&lt;font style=&quot;color: rgb(255, 102, 102);&quot;&gt;arv&lt;/font&gt;2&quot; kus väärtus on hetkel 0" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=45;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-22.5" y="350" width="465" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QBQM2BOHTGnohu_MFOv3-6" target="QBQM2BOHTGnohu_MFOv3-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-6" value="Oota kuni kasutaja sisestab muutujasse &quot;&lt;font style=&quot;color: rgb(255, 51, 51);&quot;&gt;arv1&lt;/font&gt;&quot; arvväärtuse." style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="150" y="520" width="310" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QBQM2BOHTGnohu_MFOv3-8" target="QBQM2BOHTGnohu_MFOv3-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-8" value="Oota kuni kasutaja sisestab muutujasse &quot;&lt;font style=&quot;color: rgb(255, 51, 51);&quot;&gt;arv1&lt;/font&gt;&quot; arvväärtuse." style="whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="150" y="670" width="310" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QBQM2BOHTGnohu_MFOv3-12" target="QBQM2BOHTGnohu_MFOv3-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-12" value="Tekita täisarvu andmetüüpi muutuja &quot;&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;summa&quot;&amp;nbsp; kus väärtus on muutujate &quot;arv1&quot; ja &quot;arv2&quot; liidetud tulemus&lt;/font&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="880" width="365" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QBQM2BOHTGnohu_MFOv3-14" target="QBQM2BOHTGnohu_MFOv3-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-14" value="Kuva kasutajale muutuja &quot;summa&quot; väärtus koos sõnumiga &quot;Liitmistehte tulemus on:&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="1050" width="365" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="QBQM2BOHTGnohu_MFOv3-16" value="Lõpp" style="ellipse;whiteSpace=wrap;html=1;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="230" y="1200" width="120" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
